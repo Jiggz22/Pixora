@@ -1,0 +1,65 @@
+.case-page {
+  background: radial-gradient(circle at top, #0b1020, #050711);
+  min-height: 100vh;
+  padding: 100px 8%;
+  color: #e6e8ff;
+}
+
+.case-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 12px;
+}
+
+.case-hero p {
+  color: #aab0ff;
+  max-width: 700px;
+}
+
+.case-tags {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.case-tags span {
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: rgba(120,130,255,0.15);
+  color: #9aa2ff;
+  font-size: 0.85rem;
+}
+
+.case-section {
+  margin-top: 70px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 24px;
+  padding: 40px;
+  border: 1px solid rgba(120,130,255,0.25);
+}
+
+.case-section h2 {
+  margin-bottom: 16px;
+  font-size: 1.6rem;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.case-img {
+  width: 100%;
+  border-radius: 16px;
+  transition: transform 0.4s ease;
+}
+
+.case-img:hover {
+  transform: scale(1.04);
+}
+
+.back-link {
+  margin-top: 80px;
+  display: inline-block;
+  color: #7d87ff;
+}
